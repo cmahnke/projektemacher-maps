@@ -1,7 +1,7 @@
 {
   "name": "projektemacher-map-viewer",
   "dependencies": {
-    "@fontsource/open-sans": "^5.0.12",
+    "@fontsource/open-sans": "^6.0.0",
     "normalize.css": "^8.0.1",
     "ol": "10.11.0",
     "ol-mapbox-style": "^13.0.1"
